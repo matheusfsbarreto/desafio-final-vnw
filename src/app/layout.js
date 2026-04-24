@@ -1,7 +1,7 @@
 import './globals.css'
 
 export const metadata = {
-  title: 'Abrigos RS — Enchentes',
+  title: 'SOS Abrigos — Enchentes',
   description: 'Sistema de localização de abrigos em situação de enchente',
 }
 

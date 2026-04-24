@@ -158,6 +158,15 @@ CREATE TABLE abrigos (
 ```
 
 ---
+## 🌐 Deploy
+
+A API está hospedada no **Render** e o banco de dados no **Neon** (PostgreSQL na nuvem).
+
+- **API em produção:** `https://enchentes-api.onrender.com`
+- **Aplicação web:** [https://desafio-final-vnw-theta.vercel.app](https://desafio-final-vnw-theta.vercel.app)
+
+> ⚠️ A primeira requisição pode demorar até 60 segundos para o servidor acordar. Aguarde alguns instantes caso a aplicação não carregue os dados imediatamente.
+---
 
 ## 🚀 Como Rodar o Projeto
 
